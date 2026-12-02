@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Linux installation – Veilryn</title>
+<meta name="description" content="Download and install Veilryn on Linux.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/veilryn-192.png" type="image/png">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/veilryn-192.png" alt="" width="32" height="32">Veilryn</a>
+    <nav class="top" aria-label="Main">
+      <ul>
+        <li><a href="/">About</a></li>
+        <li><a href="/installation/" aria-current="page">Installation</a></li>
+        <li><a href="https://github.com/veilryn/veilryn/releases">Release notes</a></li>
+        <li><a href="https://github.com/veilryn/veilryn">Source code</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="wrap doc">
+<nav class="side" aria-label="Operating systems"><ul><li><a href="/installation/windows/">Windows</a></li><li><a href="/installation/linux/" aria-current="page">Linux</a></li><li><a href="/installation/arch/">Arch Linux</a></li><li><a href="/installation/macos/">macOS</a></li></ul></nav>
+<main id="main">
+<h1>Install Veilryn on Linux</h1>
+<p>Builds are for 64-bit x86 Linux. On Arch Linux, see the <a href="/installation/arch/">Arch Linux page</a>.</p>
+<h2 id="appimage">AppImage</h2>
+<p>One file that runs on most distributions. Download it, make it executable and run it:</p>
+<div class="actions"><a class="button primary" href="https://github.com/veilryn/veilryn/releases/download/v161.0-4/Veilryn-161.0-4-x86_64.AppImage">Download<span class="file">Veilryn-161.0-4-x86_64.AppImage</span></a></div>
+<p class="all-versions"><a href="https://github.com/veilryn/veilryn/releases">All versions and release notes</a></p>
+<pre><code>chmod +x Veilryn-161.0-4-x86_64.AppImage
+./Veilryn-161.0-4-x86_64.AppImage</code></pre>
+<h2 id="tarball">Tarball</h2>
+<p>The plain build. Unpack it wherever you like and run <code>veilryn/veilryn</code>:</p>
+<div class="actions"><a class="button primary" href="https://github.com/veilryn/veilryn/releases/download/v161.0-4/Veilryn-161.0-4-linux-x86_64.tar.xz">Download<span class="file">Veilryn-161.0-4-linux-x86_64.tar.xz</span></a></div>
+<p class="all-versions"><a href="https://github.com/veilryn/veilryn/releases">All versions and release notes</a></p>
+<pre><code>tar -xJf Veilryn-161.0-4-linux-x86_64.tar.xz
+./veilryn/veilryn</code></pre>
+<p class="note">Veilryn doesn't update itself on Linux yet. Download the new release when one comes out.</p>
+<h2 id="verify">Check the download</h2>
+<p>On the <a href="https://github.com/veilryn/veilryn/releases/latest">release page</a>, GitHub shows a <code>sha256:</code> checksum next to each file. Work out the checksum of your file and check that the two match exactly. If they differ, don't run the file: download it again.</p>
+<pre><code>sha256sum Veilryn-161.0-4-x86_64.AppImage</code></pre>
+<p class="next"><a href="/installation/arch/">Arch Linux →</a></p>
+</main>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#appimage">AppImage</a></li><li><a href="#tarball">Tarball</a></li><li><a href="#verify">Check the download</a></li></ul></nav>
+</div>
+<footer class="site">
+  <div class="wrap">
+    <p><a href="https://github.com/veilryn/veilryn/blob/main/LICENSE">Licence (MPL 2.0)</a> · <a href="https://github.com/veilryn/veilryn/blob/main/NOTICE.md">Third-party notices</a> · <a href="https://github.com/veilryn/veilryn.app">Website source</a></p>
+    <p>Veilryn is not affiliated with Mozilla. This site uses no cookies, trackers, analytics or third-party requests.</p>
+  </div>
+</footer>
+</body>
+</html>

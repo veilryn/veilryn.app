@@ -15,91 +15,86 @@
 <header class="site">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/veilryn-192.png" alt="" width="32" height="32">Veilryn</a>
-    <nav aria-label="Main">
+    <nav class="top" aria-label="Main">
       <ul>
-        <li><a href="/" aria-current="page">Home</a></li>
-        <li><a href="/download.html">Download</a></li>
+        <li><a href="/" aria-current="page">About</a></li>
+        <li><a href="/installation/">Installation</a></li>
+        <li><a href="https://github.com/veilryn/veilryn/releases">Release notes</a></li>
         <li><a href="https://github.com/veilryn/veilryn">Source code</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="main" class="wrap">
-  <section class="hero">
-    <div>
-      <h1>A Firefox you don't have to fix first.</h1>
-      <p>Veilryn is a privacy browser built on Firefox. It starts with strict privacy settings, blocks ads and trackers, answers cookie banners for you, and keeps telemetry off.</p>
-      <div class="actions">
-        <a class="button primary" href="/download.html">Download Veilryn</a>
-        <a class="button" href="https://github.com/veilryn/veilryn">View the source</a>
-      </div>
+<main id="main">
+  <section class="hero wrap">
+    <div class="logo-glow"><img src="/assets/veilryn-512.png" alt="" width="512" height="512"></div>
+    <h1>Veilryn</h1>
+    <p class="tagline">A privacy browser based on Firefox, private from the first start.</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/veilryn/veilryn">Source code</a>
+      <a class="button" href="https://github.com/veilryn/veilryn/releases">Release notes</a>
+      <a class="button primary" href="/installation/">Installation</a>
     </div>
-    <div class="logo-glow"><img src="/assets/veilryn-512.png" alt="The Veilryn logo, a faceted V" width="512" height="512"></div>
   </section>
 
-  <h2 id="features">What's in it</h2>
-  <ul class="grid">
-    <li class="card">
-      <h3>Privacy by default</h3>
-      <p>Settings that hide you from trackers are on from the first start:</p>
-      <ul>
-        <li>Firefox's fingerprinting resistance in every window</li>
-        <li>Total Cookie Protection and Strict tracking protection</li>
-        <li>Tracking-parameter stripping, bounce-tracking protection, Global Privacy Control and HTTPS-Only mode</li>
-        <li>Telemetry and studies turned off; DuckDuckGo is the default search</li>
-        <li>New profiles clear history, cookies and cache when you close Veilryn (you can switch this off)</li>
-      </ul>
-    </li>
-    <li class="card">
-      <h3>uBlock Origin</h3>
-      <p>The uBlock Origin content blocker is installed for you, and runs in private windows too. The privacy panel in the address bar shows what it blocked on the current site.</p>
-    </li>
-    <li class="card">
-      <h3>NoScript and security levels</h3>
-      <p>Choose how much websites may run:</p>
-      <ul>
-        <li><strong>Balanced</strong>: the everyday default</li>
-        <li><strong>Strict</strong>: scripts only on https sites, some fonts and math off, audio and video need a click</li>
-        <li><strong>Maximum</strong>: JavaScript off by default, for static sites</li>
-      </ul>
-      <p>NoScript, installed with Veilryn, enforces the site script limits.</p>
-    </li>
-    <li class="card">
-      <h3>Dark mode</h3>
-      <p>Built-in dark mode for websites, with per-site settings, using an engine and site fixes ported from Dark Reader.</p>
-    </li>
-    <li class="card">
-      <h3>Website cleanup</h3>
-      <p><strong>Forget This Site</strong> deletes what one website stored: cookies, storage, cache and history, for that origin only or for the whole website and its subdomains. It shows the result for each kind of data. Saved logins are never selected in advance.</p>
-      <p>Tracking parameters are removed from links, using the ClearURLs rules.</p>
-    </li>
-    <li class="card">
-      <h3>Cookie and consent handling</h3>
-      <p>Veilryn answers supported cookie consent banners with the choices you set once, using the Consent-O-Matic engine and rules. The rules are bundled, so nothing is downloaded while you browse.</p>
-    </li>
-    <li class="card">
-      <h3>Optional Tor mode</h3>
-      <p>A separate Veilryn instance with its own profile that sends everything through the Tor network, using the official Tor Expert Bundle. It is still in development, and it is <strong>not</strong> a replacement for Tor Browser.</p>
-    </li>
-    <li class="card">
-      <h3>Signed updates on Windows</h3>
-      <p>On Windows, Veilryn updates itself and installs only what it can verify: every update is signed with Veilryn's own Ed25519 keys, and its size and SHA-256 are checked before it installs. On Arch Linux, pacman handles updates.</p>
-    </li>
-  </ul>
+  <div class="wrap narrow">
+    <h2 id="what">What is Veilryn?</h2>
+    <p>Veilryn is a browser built from Firefox's source, set up for privacy before you open your first page. It turns on Firefox's strongest protections against tracking and fingerprinting, installs uBlock Origin and NoScript, and keeps telemetry and studies off.</p>
+    <p>On top of Firefox it adds a privacy panel in the address bar: built-in dark mode, Forget This Site, automatic answers to cookie consent banners, and removal of tracking parameters from links.</p>
 
-  <h2 id="open">Open source</h2>
-  <p>Veilryn's own code is under the <a href="https://github.com/veilryn/veilryn/blob/main/LICENSE">Mozilla Public License 2.0</a>, like Firefox. Parts from other projects (ClearURLs, Dark Reader, Consent-O-Matic, Tor Browser, fonts) keep their own licences; see the <a href="https://github.com/veilryn/veilryn/blob/main/NOTICE.md">notices</a>. Veilryn is not made by, or endorsed by, Mozilla or any of those projects.</p>
-  <div class="actions">
-    <a class="button" href="https://github.com/veilryn/veilryn">Source code on GitHub</a>
-    <a class="button" href="https://github.com/veilryn/veilryn/issues">Report a problem</a>
+    <h2 id="features">Main features</h2>
+    <ul class="grid">
+      <li class="card">
+        <h3>Private by default</h3>
+        <p>Fingerprinting resistance in every window, Total Cookie Protection, Strict tracking protection, bounce-tracking protection, Global Privacy Control and HTTPS-Only mode. New profiles clear history, cookies and cache when Veilryn closes; you can switch that off.</p>
+      </li>
+      <li class="card">
+        <h3>No telemetry</h3>
+        <p>Telemetry and Firefox studies are turned off, and DuckDuckGo is the default search engine.</p>
+      </li>
+      <li class="card">
+        <h3>Content blocker included</h3>
+        <p>uBlock Origin is installed for you and runs in private windows too. The privacy panel shows what it blocked on the current site.</p>
+      </li>
+      <li class="card">
+        <h3>Security levels</h3>
+        <p>Balanced, Strict (scripts only on https sites; audio and video need a click) or Maximum (JavaScript off by default). NoScript enforces the site script limits.</p>
+      </li>
+      <li class="card">
+        <h3>Dark mode</h3>
+        <p>Dark mode for websites, with per-site settings, using an engine and site fixes ported from Dark Reader.</p>
+      </li>
+      <li class="card">
+        <h3>Website cleanup</h3>
+        <p>Forget This Site deletes a website's cookies, storage, cache and history, for one origin or the whole site, and shows the result for each kind of data. Saved logins are never selected in advance.</p>
+      </li>
+      <li class="card">
+        <h3>Cookie banners answered</h3>
+        <p>Supported consent banners are answered with the choices you set once, using the Consent-O-Matic engine and rules. The rules are bundled, so nothing is downloaded while you browse.</p>
+      </li>
+      <li class="card">
+        <h3>Optional Tor mode</h3>
+        <p>A separate Veilryn instance with its own profile that sends everything through Tor, using the official Tor Expert Bundle. Still in development, and not a replacement for Tor Browser.</p>
+      </li>
+      <li class="card">
+        <h3>Signed updates</h3>
+        <p>On Windows, Veilryn installs only updates signed with its own Ed25519 keys, after checking their size and SHA-256. On Arch Linux, pacman handles updates.</p>
+      </li>
+    </ul>
+
+    <h2 id="source">Open source</h2>
+    <p>Veilryn's own code is under the <a href="https://github.com/veilryn/veilryn/blob/main/LICENSE">Mozilla Public License 2.0</a>, like Firefox. Parts from other projects (ClearURLs, Dark Reader, Consent-O-Matic, Tor Browser, fonts) keep their own licences; see the <a href="https://github.com/veilryn/veilryn/blob/main/NOTICE.md">third-party notices</a>.</p>
+
+    <h2 id="questions">Questions?</h2>
+    <p>Found a bug or have a question? Open an issue in the <a href="https://github.com/veilryn/veilryn/issues">issue tracker</a>.</p>
   </div>
 </main>
 
 <footer class="site">
   <div class="wrap">
-    <p><a href="https://github.com/veilryn/veilryn">Source code</a> · <a href="https://github.com/veilryn/veilryn/blob/main/LICENSE">Licence (MPL 2.0)</a> · <a href="https://github.com/veilryn/veilryn/blob/main/NOTICE.md">Third-party notices</a> · <a href="https://github.com/veilryn/veilryn.app">This website's source</a></p>
-    <p>This site uses no cookies, trackers, analytics or third-party requests. Firefox is a trademark of the Mozilla Foundation.</p>
+    <p><a href="https://github.com/veilryn/veilryn/blob/main/LICENSE">Licence (MPL 2.0)</a> · <a href="https://github.com/veilryn/veilryn/blob/main/NOTICE.md">Third-party notices</a> · <a href="https://github.com/veilryn/veilryn.app">Website source</a></p>
+    <p>Veilryn is not affiliated with Mozilla. This site uses no cookies, trackers, analytics or third-party requests.</p>
   </div>
 </footer>
 </body>
