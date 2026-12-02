@@ -3,6 +3,8 @@
   "name": "veilryn-app",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    // Missing addresses get 404.html with a real 404 status.
+    "not_found_handling": "404-page"
   }
 }

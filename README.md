@@ -18,6 +18,9 @@ the grid.
   remain the trademarks of their owners (Microsoft, the Arch Linux project, Apple); Tux is by Larry Ewing, made with
   The GIMP
 - `wrangler.jsonc`, `.assetsignore`: the Cloudflare config, and the files it must not publish
+- `_headers`: security headers Cloudflare sends with every file. The content security policy allows only the
+  site's own files and no inline code or styles, so keep scripts and styles in `assets/`
+- `404.html`: shown for any missing address; its links start at the site root
 
 ## New release
 

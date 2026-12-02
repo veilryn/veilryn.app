@@ -141,6 +141,15 @@ nav.top a:hover, nav.top a[aria-current="page"] { color: #FFFFFF; }
 
 /* Cards draw in from the left on load */
 .os-grid > li, .grid > li { animation: reveal 500ms var(--ease) backwards; animation-delay: calc(var(--i, 0) * 80ms); }
+/* Stagger: each card starts 80ms after the one before (set here, not inline, for the content security policy) */
+.os-grid > li:nth-child(2), .grid > li:nth-child(2) { --i: 1; }
+.os-grid > li:nth-child(3), .grid > li:nth-child(3) { --i: 2; }
+.os-grid > li:nth-child(4), .grid > li:nth-child(4) { --i: 3; }
+.os-grid > li:nth-child(5), .grid > li:nth-child(5) { --i: 4; }
+.os-grid > li:nth-child(6), .grid > li:nth-child(6) { --i: 5; }
+.os-grid > li:nth-child(7), .grid > li:nth-child(7) { --i: 6; }
+.os-grid > li:nth-child(8), .grid > li:nth-child(8) { --i: 7; }
+.os-grid > li:nth-child(9), .grid > li:nth-child(9) { --i: 8; }
 @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 
 .note { border-left: 2px solid #FFFFFF; background: var(--panel); padding: .75rem 1rem; color: var(--muted); margin: 1rem 0; }
