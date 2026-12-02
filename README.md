@@ -1,6 +1,7 @@
 # veilryn.app
 
-The website for [Veilryn](https://github.com/veilryn/veilryn), served by GitHub Pages at https://veilryn.app.
+The website for [Veilryn](https://github.com/veilryn/veilryn), served at https://veilryn.app by a Cloudflare Worker that only
+serves these static files (`wrangler.jsonc`). Each push to `main` redeploys it.
 
 Plain HTML and CSS: no build step, no JavaScript, no third-party requests. Edit the files and push to `main`.
 
@@ -10,7 +11,7 @@ Plain HTML and CSS: no build step, no JavaScript, no third-party requests. Edit 
 - `assets/style.css`: the stylesheet
 - `assets/veilryn-*.png`, `favicon.ico`: the Veilryn logo, from `branding/icons/` in the main repository
 - `assets/fonts/ChakraPetch-SemiBold.ttf`: Chakra Petch, SIL Open Font License 1.1 (`assets/fonts/OFL.txt`)
-- `CNAME`: the custom domain
+- `wrangler.jsonc`, `.assetsignore`: the Cloudflare config, and the files it must not publish
 
 ## New release
 
@@ -23,9 +24,10 @@ Get-ChildItem -Recurse -Filter *.html | ForEach-Object { (Get-Content $_.FullNam
 
 This only works while the release file names keep the pattern `Veilryn-<version>-setup.exe` and so on.
 
-## Don't move this to veilryn.github.io
+## Updates are not served from here
 
-This must stay a project repository. A custom domain on the organisation's root site (`veilryn.github.io`) would
-also move `veilryn.github.io/veilryn/update/`, which the Windows updater reads.
+The Windows updater reads `https://veilryn.github.io/veilryn/update/`, from the main repository's `gh-pages` branch.
+This site has nothing to do with it. Never set a custom domain on a `veilryn.github.io` repository: GitHub would
+redirect that update path too.
 
 Site content is under the Mozilla Public License 2.0, like Veilryn.

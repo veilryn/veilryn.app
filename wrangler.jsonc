@@ -1,0 +1,8 @@
+// Cloudflare Worker that only serves the static files in this folder (no Worker code).
+{
+  "name": "veilryn-app",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}
