@@ -11,10 +11,13 @@
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
+<canvas class="floor" aria-hidden="true"></canvas>
+<div class="scan" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap">
     <a class="brand" href="../index.html"><img src="../assets/veilryn-192.png" alt="" width="32" height="32">Veilryn</a>
+    <span class="tag">build <b>161.0-4</b></span>
     <nav class="top" aria-label="Main">
       <ul>
         <li><a href="../index.html">About</a></li>
@@ -25,10 +28,11 @@
     </nav>
   </div>
 </header>
-<main id="main" class="wrap narrow">
-<h1 style="margin-top:2.5rem">Installation</h1>
-<p>Select your operating system. The current version is <strong>161.0-4</strong>.</p>
-<ul class="os-grid"><li><a class="os-card" href="../installation/windows/index.html"><strong>Windows</strong><span>Installer or portable zip</span></a></li><li><a class="os-card" href="../installation/linux/index.html"><strong>Linux</strong><span>AppImage or tarball</span></a></li><li><a class="os-card" href="../installation/arch/index.html"><strong>Arch Linux</strong><span>Build from packaging/arch</span></a></li><li><a class="os-card" href="../installation/macos/index.html"><strong>macOS</strong><span>Apple Silicon disk image</span></a></li></ul>
+<main id="main" class="wrap narrow page-top">
+<p class="tag">// select target system</p>
+<h1>Installation</h1>
+<p>Pick your operating system. Current version: <strong>161.0-4</strong>.</p>
+<ul class="os-grid"><li style="--i:0"><a class="os-card" href="../installation/windows/index.html"><div class="panel"><div class="in"><div class="meta"><span>SYS.01</span><i>x86-64 ▸</i></div><img src="../assets/os/windows.svg" alt="" width="64" height="64"><strong>Windows</strong><span>Installer or portable zip</span></div></div></a></li><li style="--i:1"><a class="os-card" href="../installation/linux/index.html"><div class="panel"><div class="in"><div class="meta"><span>SYS.02</span><i>x86-64 ▸</i></div><img src="../assets/os/tux.avif" alt="" width="64" height="64"><strong>Linux</strong><span>AppImage or tarball</span></div></div></a></li><li style="--i:2"><a class="os-card" href="../installation/arch/index.html"><div class="panel"><div class="in"><div class="meta"><span>SYS.03</span><i>PKGBUILD ▸</i></div><img src="../assets/os/archlinux.svg" alt="" width="64" height="64"><strong>Arch Linux</strong><span>Build from packaging/arch</span></div></div></a></li><li style="--i:3"><a class="os-card" href="../installation/macos/index.html"><div class="panel"><div class="in"><div class="meta"><span>SYS.04</span><i>ARM64 ▸</i></div><img src="../assets/os/apple-white.svg" alt="" width="64" height="64"><strong>macOS</strong><span>Apple Silicon disk image</span></div></div></a></li></ul>
 <p class="all-versions"><a href="https://github.com/veilryn/veilryn/releases">All versions and release notes</a></p>
 </main>
 <footer class="site">
@@ -37,5 +41,6 @@
     <p>Veilryn is not affiliated with Mozilla. This site uses no cookies, trackers, analytics or third-party requests.</p>
   </div>
 </footer>
+<script src="../assets/floor.js" defer></script>
 </body>
 </html>

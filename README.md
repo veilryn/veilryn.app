@@ -3,14 +3,20 @@
 The website for [Veilryn](https://github.com/veilryn/veilryn), served at https://veilryn.app by a Cloudflare Worker that only
 serves these static files (`wrangler.jsonc`). Each push to `main` redeploys it.
 
-Plain HTML and CSS: no build step, no JavaScript, no third-party requests. Edit the files and push to `main`.
+Plain HTML and CSS: no build step and no third-party requests. Edit the files and push to `main`. The only script,
+`assets/floor.js`, draws the moving grid at the bottom of each page; without JavaScript the site works the same, minus
+the grid.
 
 - `index.html`: home page
 - `installation/`: operating-system picker, and one page each for `windows/`, `linux/`, `arch/` and `macos/`
   with direct download buttons
 - `assets/style.css`: the stylesheet
+- `assets/floor.js`: the moving grid floor (canvas)
 - `assets/veilryn-*.png`, `favicon.ico`: the Veilryn logo, from `branding/icons/` in the main repository
 - `assets/fonts/ChakraPetch-SemiBold.ttf`: Chakra Petch, SIL Open Font License 1.1 (`assets/fonts/OFL.txt`)
+- `assets/os/`: operating-system logos, copied from [librewolf.net](https://librewolf.net/installation/). They
+  remain the trademarks of their owners (Microsoft, the Arch Linux project, Apple); Tux is by Larry Ewing, made with
+  The GIMP
 - `wrangler.jsonc`, `.assetsignore`: the Cloudflare config, and the files it must not publish
 
 ## New release
